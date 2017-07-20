@@ -3,4 +3,62 @@ Welcome to the SESNspectraPCA wiki! This page will be dedicated to presenting fi
 # SNID Spectra
 
 We use SNID-ified spectra that have been cleaned for atmospheric effects and continuum normalized. Since we are only interested in large features in the spectra, we reduce the resolution by combining wavelength bins. This reduces the dimension of each spectra. Spectra with large gaps are thrown out.
-![test](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/All_spec_post_process_phase15pm5.png?raw=true)
+## Figure 1
+Figure 1 shows the SNID Spectra used at phase = 15 +/- 5 Days after V max. The spectra are filtered to the wavelength range 4000 to 7000, and spectra with gaps have been thrown away.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/All_spec_post_process_phase15pm5.png?raw=true)
+
+# PCA
+
+We use PCA to reduce the dimension of the spectra phase space. PCA finds the directions in phase space that contain the most information on the spectra variation. Below we show the first few eigenspectra of the phase = 15 +/- 5 set of spectra.
+
+## Figure 2
+Figure 2 shows the first 8 principal components. These are the most important components for explaining spectra variation. The label on each component shows the cumulative percent of variation that is explained by the components up to the one in question. As we can see, using the first 8 components is enough to preserve 80% of the information in our spectra sample.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_eigenspectra_phase15pm5.png?raw=true)
+
+Using the eigenspectra, we can reconstruct the original spectra.  Using more eigenspectra will result in better reconstructions of the original spectra.
+## Figure 3
+Figure 3 shows an example spectrum that has been reconstructed using varying numbers eigenspectra.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_spec_recreate_phase15pm5.png?raw=true)
+
+We now are interested in analyzing the spectra in PCA space. For the time being, we consider the first 5 principal components, which contain about 75% of the spectra variance. One goal is to find clustering that could be used for classification, or understanding how different the current SNe categories really are.
+## Figure 4
+Figure 4 shows the 2D marginalizations of the PCA components for the phase = 15 +/- 5 spectra sample. The translucent larger circles show the centroids of the different SNe types. There are four important things to note:
+
+1. Component 0 separates Ic broad from the other types.
+2. Component 3 separates IIb from the other types.
+3. Component 2 separates a subsample of Ib from the rest of the Ib.
+4. There are some rogue SNe that are found near the centroids of other types, far from their own centroid.
+
+We will investigate each of the above points.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_2Dcomp_phase15pm5.png?raw=true)
+
+First consider bulletin 3. This separation of a subsample of type Ib SNe is a little unexpected. We are immediately interested in which SNe make up this subsample
+## Figure 5
+Figure 5 shows PCA component 2 vs PCA component 4, and zooms in on the Ib subtype.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_Comp2_subtype_zoomin_phase15pm5.png?raw=true)
+
+For the following, we ignore the type IIb SN2011ei and focus on the other five SNe that are classified as type Ib. In order to understand how these SNe spectra differ from the other Ib spectra, we average the main Ib spectra and compare the average Ib spectra to the subgroup.
+## Figure 6
+Figure 6 shows the average type Ib spectrum compared to each of the subgroup Ib spectra. We include a scaled version of PCA Component 2 in each plot to see which feature this component is singling out. It appears as if the Ib subgroup spectra are systematically shifted to the left.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Ib_subtype_phase15pm5.png?raw=true)
+
+We now consider the rogue SNe mentioned in bulletin 4. Specifically, we will consider the plot of PCA component 1 vs PCA component 3. There are some rogue SNe near the Ib locus, and also some rogue SNe near the Ic locus.
+## Figure 7
+Figure 7 identifies SN2004gt as a type Ic which is far from the Ic locus and very close to the Ib locus.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA2vs3_rogueSN_in_Ib_space.png?raw=true)
+## Figure 8
+Figure 8 identifies SN2009jf and SN1990I as type Ib SNe near the Ic locus, and SN1997ef and SN2003jd as type Ic broad near the Ic locus.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA2vs3_rogueSN_in_Ic_space.png?raw=true)
+
+# Comparing PCA and Liu, Modjaz et al Templates
+We present a series of plots comparing the first 8 PCA eigenspectra to the Liu, Modjaz et al templates.
+## Figure 9
+Figure 9 shows the average spectra that make the templates.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Flattened_mean_spec_phase15pm5.png?raw=true)
+## Figure 10
+Figure 10 shows the Ib template with the first 8 PCA eigenspectra overplotted.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Ib_template_vs_PCAcomp_phase15pm5.png?raw=true)
+## Figure 11 shows the Ic template with the first 8 PCA eigenspectra overplotted.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Ic_template_vs_PCAcomp_phase15pm5.png?raw=true)
+## Figure 12 shows the IIb template with the first 8 PCA eigenspectra overplotted.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/IIb_template_vs_PCAcomp_phase15pm5.png?raw=true)
