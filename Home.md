@@ -58,7 +58,11 @@ Figure 9 shows the average spectra that make the templates.
 ## Figure 10
 Figure 10 shows the Ib template with the first 8 PCA eigenspectra overplotted.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Ib_template_vs_PCAcomp_phase15pm5.png?raw=true)
-## Figure 11 shows the Ic template with the first 8 PCA eigenspectra overplotted.
+
+## Figure 11 
+Figure 11 shows the Ic template with the first 8 PCA eigenspectra overplotted.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Ic_template_vs_PCAcomp_phase15pm5.png?raw=true)
-## Figure 12 shows the IIb template with the first 8 PCA eigenspectra overplotted.
+
+## Figure 12 
+Figure 12 shows the IIb template with the first 8 PCA eigenspectra overplotted.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/IIb_template_vs_PCAcomp_phase15pm5.png?raw=true)
