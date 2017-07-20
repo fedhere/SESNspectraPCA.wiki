@@ -66,3 +66,14 @@ Figure 11 shows the Ic template with the first 8 PCA eigenspectra overplotted.
 ## Figure 12 
 Figure 12 shows the IIb template with the first 8 PCA eigenspectra overplotted.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/IIb_template_vs_PCAcomp_phase15pm5.png?raw=true)
+
+# Comparing PCA phase = 0 vs phase = 15
+We are interested to understand how effective PCA is as a function of time after V max. Certain differences, like the He absorption lines that distinguish Ib/Ic SNe from Liu, Modjaz et al, are only apparent about 10 days after Vmax. Here we present the 2D marginalizations of the PCA components for phase = 0 +/- 5 days and compare them to the above Figure 4.
+
+## Figure 13
+Figure 13 shows the phase = 0 +/- 5 PCA 2D marginalizations. Notice that component 1 still does a reasonable job of separating the type IIb SNe. PCA component 0 separates Ic broad very well. Interestingly, the subgroup of type Ib SNe that was identified at phase = 15 +/- 5 in Figure 5 is no longer distinguishable.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_2Dcomp_phase0pm5.png?raw=true)
+
+## Figure 14
+Figure 14 presents the eigenspectra corresponding to the phase = 0 +/- 5 sample.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_eigenspectra_phase0pm5.png?raw=true)
