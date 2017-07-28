@@ -35,7 +35,7 @@ We will investigate each of the above points.
 First consider bulletin 3. This separation of a subsample of type Ib SNe is a little unexpected. We are immediately interested in which SNe make up this subsample
 ## Figure 4.1 (Interactive)
 We present Figure 4 in Plotly so that it is interactive.
-![](https://plot.ly/~mew488/216/pca-component-2d-marginalizations-phase-15-5/)
+[Figure 4 Plotly](https://plot.ly/~mew488/216/pca-component-2d-marginalizations-phase-15-5/)
 
 ## Figure 5
 Figure 5 shows PCA component 2 vs PCA component 4, and zooms in on the Ib subtype.
