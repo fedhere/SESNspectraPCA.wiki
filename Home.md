@@ -77,3 +77,23 @@ Figure 13 shows the phase = 0 +/- 5 PCA 2D marginalizations. Notice that compone
 ## Figure 14
 Figure 14 presents the eigenspectra corresponding to the phase = 0 +/- 5 sample.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/PCA_eigenspectra_phase0pm5.png?raw=true)
+
+# Reconstructing Spectra
+Here we present plots showing how many PCA components are necessary to reconstruct each SNe type of spectrum to a given accuracy. We also show plots for a given number of PCA components, what accuracy is achieved in the reconstruction.
+
+## Figure 15
+Figure 15 shows how many PCA components are needed to achieve 50% accuracy in reconstructing the spectra.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_Threshhold_50.png?raw=true)
+## Figure 16
+Figure 16 shows how many PCA components are needed to achieve 80% accuracy in reconstructing the spectra.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_Threshhold_80.png?raw=true)
+## Figure 17
+Figure 17 shows the percent accuracy of the reconstruction using 5 components.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_ncomp5.png?raw=true)
+## Figure 18 
+Figure 18 shows the percent accuracy of the reconstruction using 10 components.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_ncomp10.png?raw=true)
+## Figure 19 
+Figure 19 shows the percent accuracy of the reconstruction using 20 components.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_ncomp20.png?raw=true)
+
