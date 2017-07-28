@@ -6,6 +6,7 @@ We use SNID-ified spectra that have been cleaned for atmospheric effects and con
 ## Figure 1
 Figure 1 shows the SNID Spectra used at phase = 15 +/- 5 Days after V max. The spectra are filtered to the wavelength range 4000 to 7000, and spectra with gaps have been thrown away.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/All_spec_post_process_phase15pm5.png?raw=true)
+Here is a link to the Plotly version of Figure 1 for interacting: [Plotly Figure 1](https://plot.ly/~mew488/218/snid-spectra/)
 
 # PCA
 
