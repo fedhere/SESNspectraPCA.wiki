@@ -97,3 +97,8 @@ Figure 18 shows the percent accuracy of the reconstruction using 10 components.
 Figure 19 shows the percent accuracy of the reconstruction using 20 components.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Reconstruct_PCA_ncomp20.png?raw=true)
 
+# ICA
+Here we show the results of using ICA on spectra that have been reduced in dimension using PCA. The following plot uses 8 PCA components. Every component in ICA is weighted equally, so it is not helpful to only look at a subset of the ICA components. 
+## Figure 20
+Figure 20 shows ICA 2D marginalizations using 8 components. The original spectra are reduced using the first 8 PCA components.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/ICA_2Dcomp_phase15pm5.png?raw=true)
