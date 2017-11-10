@@ -107,3 +107,8 @@ Here we show the results of using ICA on spectra that have been reduced in dimen
 ## Figure 20
 Figure 20 shows ICA 2D marginalizations using 8 components. The original spectra are reduced using the first 8 PCA components.
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/ICA_2Dcomp_phase15pm5.png?raw=true)
+
+# Smoothing IcBL
+Here we repeat our analysis using smoothed spectra for the IcBL supernovae. Figure 21 shows the result of smoothing the IcBL spectra.
+## Figure 21
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/IcBL_smoothed_v2_spectra_phase15pm5.png?raw=true)
