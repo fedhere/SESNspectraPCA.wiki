@@ -112,3 +112,11 @@ Figure 20 shows ICA 2D marginalizations using 8 components. The original spectra
 Here we repeat our analysis using smoothed spectra for the IcBL supernovae. Figure 21 shows the result of smoothing the IcBL spectra.
 ## Figure 21
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/IcBL_smoothed_v2_spectra_phase15pm5.png?raw=true)
+
+Figure 22 shows the eigenspectra using the smoothed IcBL spectra.
+## Figure 22
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/smooth_PCA_eigenspectra_phase15pm5.png?raw=true)
+
+Figure 23 shows one of the 2D PCA marginalization plots using the smoothed IcBL spectra.
+## Figure 23
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Smooth_PCA_2Dcomp_phase15pm5.png?raw=true)
