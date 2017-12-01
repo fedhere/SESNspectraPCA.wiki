@@ -120,3 +120,7 @@ Figure 22 shows the eigenspectra using the smoothed IcBL spectra.
 Figure 23 shows one of the 2D PCA marginalization plots using the smoothed IcBL spectra.
 ## Figure 23
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/Smooth_PCA_2Dcomp_phase15pm5.png?raw=true)
+
+# SN Ib HEI 5876 line velocity
+Figure 24 shows the distribution of HEI 5876 line velocities of the SNe from Liu et al 2016 Table 3, for the SNe with phases 15 +/- 5 days. The vertical lines mark the line velocities for the unusual cluster of type Ib SNe found in Figure 5.
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/HEI5876_phase15pm5.png?raw=true)
