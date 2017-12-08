@@ -123,9 +123,18 @@ Figure 23 shows one of the 2D PCA marginalization plots using the smoothed IcBL 
 
 # SN Ib HEI 5876 line velocity
 Figure 24 shows the distribution of HEI 5876 line velocities of the SNe from Liu et al 2016 Table 3, for the SNe with phases 15 +/- 5 days. The vertical lines mark the line velocities for the unusual cluster of type Ib SNe found in Figure 5.
+## Figure 24
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/HEI5876_phase15pm5.png?raw=true)
 
 # SNe Phase Trajectories
 This work has primarily focused on analyzing spectra with phase in the range [10,15]. The eigenbasis that PCA returns is a complete basis for the phase space of spectra. Therefore, it is reasonable to decompose a spectrum with a phase outside of the range [10,15] in this basis. It is impossible to make any inferences about a single spectrum with phase outside the relevant range decomposed in the basis calculated by PCA using only spectra with phase in [10,15].  However, there may be a useful application. In the following figures, I use many phases for each type Ib and Ic spectra and plot the trajectory of each SNe in the PCA space as a function of phase. This could be informative for example, if every type Ib spectrum happened to orbit the Ib centroid, except for one that has a dramatically different trajectory. 
 
+
+Figure 25 shows an animation of the trajectories of all of the type Ic SNe in PCA space. Most of the SNe begin far away from the Ic centroid, then get closer as the phase approaches 15 days. Many of the SNe end up approaching the Ib centroid, but only at very large phase, ie near 100 days. However sn2007gr makes a loop in PCA space that brings it close to the Ib centroid much faster than the other SNe. Also, we see that it is very unlikely that the outlier sn2004gt started near the Ic centroid.
+## Figure 25
 ![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/phase_trajectory/Ic_phase_traj.gif?raw=true)
+
+
+Figure 26 shows an animation of the trajectories of all of the type Ib SNe in PCA space.
+## Figure 26
+![](https://github.com/fedhere/SESNspectraPCA/blob/master/plots/phase_trajectory/Ib_phase_traj.gif?raw=true)
